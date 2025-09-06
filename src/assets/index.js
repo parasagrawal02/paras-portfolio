@@ -26,11 +26,18 @@ import shopify from "./company/shopify.png";
 import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
 import androidos from "./company/androidos.png";
+import reactnative from "./company/reactnative.png";
+import nodejscompany from "./company/nodejscompany.png";
+import html5 from "./company/html5.png";
 
 
 import carrent from "./carrent.png";
 import jobit from "./jobit.png";
 import tripguide from "./tripguide.png";
+import agriconnect from "./agriconnect.png"
+import fashion from "./fashion.jpg"
+import coffee from "./coffee.png"
+import paras from "./paras.jpg"
 
 export {
   logo,
@@ -61,5 +68,12 @@ export {
   carrent,
   jobit,
   tripguide,
-  androidos
+  androidos,
+  reactnative,
+  nodejscompany,
+  html5,
+  agriconnect,
+  fashion,
+  coffee,
+  paras,
 };

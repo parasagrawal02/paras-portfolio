@@ -24,8 +24,13 @@ import {
   tripguide,
   threejs,
   androidos,
-  // nodejs,
-  // reactnative,
+  nodejscompany,
+  reactnative,
+  html5,
+  agriconnect,
+  fashion,
+  coffee,
+  paras
 } from "../assets";
 
 export const navLinks = [
@@ -119,55 +124,55 @@ const technologies = [
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
-    icon: androidos,
+    title: "React.js Developer(Freelance)",
+    company_name: "Self-Employed",
+    icon: reactnative,
     iconBg: "#383E56",
     date: "March 2020 - April 2021",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Built custom, high-performance UIs using React.js for multiple client websites.",
+      "Integrated APIs and third-party services to enable dynamic functionality.",
+      "Delivered responsive, accessible web apps tailored to business needs.",
+      "Communicated directly with clients to understand and execute requirements.",
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
-    icon: tesla,
+    title: "Android Developer (Freelance)",
+    company_name: "Self-Employed",
+    icon: androidos,
     iconBg: "#E6DEDD",
     date: "Jan 2021 - Feb 2022",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Built Android apps using React Native with smooth navigation and optimized performance.",
+      "Implemented push notifications, local storage, and real-time updates.",
+      "Published apps for testing and deployment through Android builds.",
+      "Debugged issues and improved app reliability across devices.",
     ],
   },
   {
-    title: "Web Developer",
-    company_name: "Shopify",
-    icon: shopify,
+    title: "Web Developer(Freelance)",
+    company_name: "Self-Employed",
+    icon: html5,
     iconBg: "#383E56",
     date: "Jan 2022 - Jan 2023",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Designed and developed static and dynamic websites for personal brands and startups.",
+      "Used HTML, CSS, JS, Tailwind, and responsive design principles.",
+      "Optimized for SEO and performance.",
+      "Delivered websites in under 3 days as per client timelines.",
     ],
   },
   {
-    title: "Full stack Developer",
-    company_name: "Meta",
-    icon: meta,
+    title: "Full stack Developer(Freelance)",
+    company_name: "Self-Employed",
+    icon: nodejscompany,
     iconBg: "#E6DEDD",
     date: "Jan 2023 - Present",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developed complete web applications using MERN (MongoDB, Express, React, Node.js).",
+      "Handled both frontend and backend logic with secure authentication and data handling.",
+      "Deployed projects using Vercel, Netlify, and Render.",
+      "Collaborated on GitHub and delivered clean, maintainable code.",
     ],
   },
 ];
@@ -175,27 +180,28 @@ const experiences = [
 const testimonials = [
   {
     testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
+      "Paras transformed our outdated website into a professional modern, user-friendly platform. The design is clean, fast, and exactly what we needed to impress our customers.",
+    name: "Priya Sharma",
+    designation: "CEO",
+    company: "Nova Retail",
+    image: "https://goodhomes.wwmindia.com/content/2022/may/ms-angelique-dhama.jpg",
   },
   {
     testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
+      "Working with Paras was seamless. He understood our requirements, communicated clearly, and delivered the project ahead of schedule.",
+    name: "Rohit Mehta",
+    designation: "Product Manager",
+    company: "TechEdge Solutions",
+    image: "https://img.freepik.com/premium-photo/happy-indian-business-man-leader-manager-standing-office-headshot-portrait_562687-3375.jpg",
   },
   {
     testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
+      "After Paras optimized our website, our conversion rate improved by 40%. His expertise in both frontend and backend saved us months of work.",
+      
+    name: "Neha Kapoor",
     designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
+    company: "BrightPath Enterprises",
+    image: "https://mercadoeconsumo.com.br/wp-content/uploads/2025/08/Nestle-Tatianna-Perri-1.jpg",
   },
 ];
 
@@ -219,7 +225,7 @@ const projects = [
       },
     ],
     image: carrent,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/parasagrawal02?tab=repositories",
   },
   {
     name: "Job IT",
@@ -240,7 +246,7 @@ const projects = [
       },
     ],
     image: jobit,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/parasagrawal02?tab=repositories",
   },
   {
     name: "Trip Guide",
@@ -261,15 +267,36 @@ const projects = [
       },
     ],
     image: tripguide,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/parasagrawal02?tab=repositories",
   },
   {
     name: "Agriconnect",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "AgriConnect is a platform that directly connects farmers with retailers within 100 km, boosting farmer profits and providing market updates with AI-powered insights.",
     tags: [
       {
         name: "nextjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: " tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: agriconnect,
+    source_code_link: "https://github.com/parasagrawal02?tab=repositories",
+  },
+  {
+    name: "Cafe Bliss – Modern Café",
+    description:
+      "A responsive cafe website with an elegant menu display, online booking feature, and contact form.Built with React.js, optimized for both desktop and mobile users.",
+    tags: [
+      {
+        name: "react",
         color: "blue-text-gradient",
       },
       {
@@ -281,16 +308,16 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
-    source_code_link: "https://github.com/",
+    image: coffee,
+    source_code_link: "https://github.com/parasagrawal02?tab=repositories",
   },
   {
-    name: "Agriconnect",
+    name: "Urban – Clothing Brand ",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "A modern e-commerce website for a clothing brand featuring product categories, shopping cart, and responsive design. and integrated with a mock payment gateway.",
     tags: [
       {
-        name: "nextjs",
+        name: "nodejs",
         color: "blue-text-gradient",
       },
       {
@@ -298,33 +325,12 @@ const projects = [
         color: "green-text-gradient",
       },
       {
-        name: "css",
+        name: "bootstrap",
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
-    source_code_link: "https://github.com/",
-  },
-  {
-    name: "Agriconnect",
-    description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
-    tags: [
-      {
-        name: "nextjs",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "supabase",
-        color: "green-text-gradient",
-      },
-      {
-        name: "css",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: tripguide,
-    source_code_link: "https://github.com/",
+    image: fashion,
+    source_code_link: "https://github.com/parasagrawal02?tab=repositories",
   },
 ];
 
